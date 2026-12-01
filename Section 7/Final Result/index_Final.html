@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style_Final.css">
+    <title>Project #1 - Final</title>
+</head>
+<body>
+<div id="main-content">
+    <h1>BIS Workshop Registration</h1>
+    <p>Fill out the form to join our next workshop.</p>
+
+    <form id="main-form" action="#" method="post">
+        <div class="form-group">
+            <label for="fullName">Full Name:</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input id="email" name="email" type="email">
+        </div>
+        <div class="form-group">
+            <label for="workshop">Workshop:</label>
+            <select id="workshop" name="workshop">
+                <option value="">-- Choose a Workshop --</option>
+                <option value="html">HTML Basics</option>
+                <option value="css">CSS Basics</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Study Level:</label>
+            <input type="radio" name="studyLevel" value="year_one">
+            <label class="inline-label">Level 1</label>
+            <input type="radio" name="studyLevel" value="year_two">
+            <label class="inline-label">Level 2</label>
+        </div>
+        <div class="form-group">
+            <label>Notes (optional):</label>
+            <textarea rows="5" name="notes" placeholder="any questions?"></textarea>
+        </div>
+        <div class="form-group">
+            <input type="checkbox" name="termsAndConditions" value="yes">
+            <label class="inline-label">I agree to the workshop rules.</label>
+        </div>
+        <button type="submit">Register</button>
+    </form>
+</div>
+</body>
+</html>

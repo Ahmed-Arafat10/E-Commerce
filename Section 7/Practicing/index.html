@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style.css">
+    <title>Project #1 - Final</title>
+</head>
+<body>
+    <div id="main-content">
+        <h1 class="center-text">BIS Workshop Registration</h1>
+        <p class="center-text">Fill out the form to join our next workshop.</p>
+        <form id="main-form" action="#" method="post">
+            <div class="form-group">
+                <label for="fullName">Full Name:</label>
+                <input id="fullName" type="text" name="fullName" placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input id="email" type="email" name="email">
+            </div>
+            <div class="form-group">
+                <label for="workshop">Workshop:</label>
+                <select id="workshop" name="workshop">
+                    <option value="">-- Choose a Workshop --</option>
+                    <option value="html">HTML Basics</option>
+                    <option value="css">CSS Basics</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Study Level:</label>
+                <input id="studyLevel1" type="radio" name="studyLevel" value="level1">
+                <label class="inline-label" for="studyLevel1">Level 1</label>
+
+                <input id="studyLevel2" type="radio" name="studyLevel" value="level2">
+                <label class="inline-label" for="studyLevel2">Level 2</label>
+            </div>
+            <div class="form-group">
+                <label for="notes">Notes (optional):</label>
+                <textarea id="notes" rows="5" name="notes" placeholder="any questions?"></textarea>
+            </div>
+            <div class="form-group">
+                <input id="termAndCondition" type="checkbox" name="termAndCondition" value="yes">
+                <label class="inline-label" for="termAndCondition">I agree to the workshop rules.</label>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
